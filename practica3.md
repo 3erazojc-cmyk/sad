@@ -1,2 +1,4 @@
 --aqui antes de que crear la regla--<img width="958" height="1079" alt="image" src="https://github.com/user-attachments/assets/fe060dbe-280a-4f2b-bf57-1f288fa733b8" />
 <img width="953" height="933" alt="image" src="https://github.com/user-attachments/assets/5682e265-7566-409a-89ee-d9e433df3a7c" />
+--mikrotik-- <img width="1888" height="1049" alt="image" src="https://github.com/user-attachments/assets/868733cb-309d-4b7b-b9ec-209f0125978a" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4a8b35e0-1509-4505-ba53-b9fd34235cef" />
