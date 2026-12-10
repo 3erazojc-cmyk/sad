@@ -2,3 +2,5 @@
 <img width="1891" height="1079" alt="image" src="https://github.com/user-attachments/assets/95c6493c-f8f7-4d5c-9da8-79f29efd5a8f" />
 
 <img width="1919" height="1079" alt="Captura de pantalla 2026-12-10 091739" src="https://github.com/user-attachments/assets/49f5e395-7423-4a33-863d-6b5e6d9854ec" />
+<img width="1919" height="1066" alt="image" src="https://github.com/user-attachments/assets/b915b85b-6f0d-4295-b4ce-0b27dc7c3f5d" />
+
